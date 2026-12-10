@@ -18,6 +18,8 @@ class Engineer(Person):
     self.job = job
   def greet(self):
     print("Hi I'm " + self.name + " and i'm a " + self.job)
+    def build(self):
+      print(self.name + " is building a rocket engine mark 44")
 
 class Engineer(Person):
   def __init__(self, name, age, job):
@@ -25,7 +27,8 @@ class Engineer(Person):
     self.job = job
   def greet(self):
     print("Hi I'm " + self.name + " and i'm a " + self.job)
-  
+  def build(self):
+    print(self.name + " is building a bridge")
 
 
 p1 = Person("Emil", 36)
@@ -33,8 +36,8 @@ p2 = Person("Jackson", 99)
 p3 = Employee("Doug Dimmadome", 45, "Owner of the Dimmsdale Dimmadome")
 p4 = Employee("Sara", 25, "Accountant")
 p5 = Employee("James", 30, "Team Rocket Agent")
-p6 = Engineer("dave", 41, "Team lead in aerospace")
-p7 = Engineer("Bryan", 22, "Mechanical and building")
+p6 = Engineer("dave", 41, "Team lead in aerospace engineering")
+p7 = Engineer("Bryan", 22, "Mechanical and building engineer")
 
 print(p1.name)
 print(p1.age)
